@@ -46,7 +46,6 @@ Recently, my research interests include：
 <!-- </div>
 </div> -->
 -	[<font color=Blue>ICLR'27</font>] `Sikai Bai`, Haoxi Li, Shuaicheng Li, Jie ZHANG, zujie wen, Song Guo, “GEAR: Co-evolving Grounded VLM Agents with Environment-Aligned Rubrics”, *International Conference on Learning Representations (ICLR), 2027.*
-[[PDF]](https://arxiv.org/html/2605.03782)
 
 -	[<font color=Blue>ICML'26</font>] Haoxi Li, Qinglin Hou, Jianfei Ma, Jinxiang Lai, Tao Han, `Sikai Bai`, Jingcai Guo, Jie Zhang, Song Guo, “What You Think is What You See: Driving Exploration in VLM Agents via Visual-Linguistic Curiosity”, *International Conference on Machine Learning (ICML), 2026.*
 [[PDF]](https://arxiv.org/html/2605.03782)
