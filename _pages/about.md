@@ -45,15 +45,15 @@ Recently, my research interests include：
 <div class='paper-box-text' markdown="1"> -->
 <!-- </div>
 </div> -->
--	[<font color=Blue>ICLR'27</font>] `Sikai Bai`, Haoxi Li, Shuaicheng Li, Jie ZHANG, zujie wen, Song Guo, “GEAR: Co-evolving Grounded VLM Agents with Environment-Aligned Rubrics”, *International Conference on Learning Representations (ICLR), 2027.*
+-	[<font color=Blue>ICLR'27</font>] `Sikai Bai`, Haoxi Li, Shuaicheng Li, Jie Zhang, Zujie Wen, Song Guo, “GEAR: Co-evolving Grounded VLM Agents with Environment-Aligned Rubrics”, *International Conference on Learning Representations (ICLR), 2027.*
 
 -	[<font color=Blue>ICML'26</font>] Haoxi Li, Qinglin Hou, Jianfei Ma, Jinxiang Lai, Tao Han, `Sikai Bai`, Jingcai Guo, Jie Zhang, Song Guo, “What You Think is What You See: Driving Exploration in VLM Agents via Visual-Linguistic Curiosity”, *International Conference on Machine Learning (ICML), 2026.*
 [[PDF]](https://arxiv.org/html/2605.03782)
 
--	[<font color=Blue>ACL'26</font>] `Sikai Bai`, Haoxi Li, Jie ZHANG, Yongjiang Liu, Song Guo, “TTVS: Boosting Self-Exploring Reinforcement Learning via Test-time Variational Synthesis”, *Association for Computational Linguistics (ACL), 2026.*
+-	[<font color=Blue>ACL'26</font>] `Sikai Bai`, Haoxi Li, Jie Zhang, Yongjiang Liu, Song Guo, “TTVS: Boosting Self-Exploring Reinforcement Learning via Test-time Variational Synthesis”, *Association for Computational Linguistics (ACL), 2026.*
 [[PDF]](https://arxiv.org/html/2604.08468v1), [[code]](https://github.com/White1973/TTVS)
 
--	[<font color=Blue>NeurIPS'25</font>] `Sikai Bai`, Haoxi Li, Jie ZHANG, Zicong Hong, Song Guo, “DiEP: Adaptive Mixture-of-Experts Compression through Differentiable Expert Pruning”, *The Thirty-ninth Annual Conference on Neural Information Processing Systems (NeurIPS, CCF-A), 2025.*
+-	[<font color=Blue>NeurIPS'25</font>] `Sikai Bai`, Haoxi Li, Jie Zhang, Zicong Hong, Song Guo, “DiEP: Adaptive Mixture-of-Experts Compression through Differentiable Expert Pruning”, *The Thirty-ninth Annual Conference on Neural Information Processing Systems (NeurIPS, CCF-A), 2025.*
 [[PDF]](https://arxiv.org/abs/2509.16105), [[Code]](https://github.com/White1973/DiEP)
 
 -	[<font color=Blue>ICLR'25</font>] Haoxi Li, Xueyang Tang, Jie Zhang, Song Guo, `Sikai Bai`, Peiran Dong, and Yue Yu, “Causally Motivated Sycophancy Mitigation for Large Language Models”, *The 13th International Conference on Learning Representations (ICLR, CCF-A), 2025.*
